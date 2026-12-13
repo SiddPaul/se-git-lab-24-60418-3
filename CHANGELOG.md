@@ -18,3 +18,9 @@
 
 \- Added T-01 admin login feature documentation.
 
+
+
+
+
+\- Added T-02 user account management feature documentation.
+

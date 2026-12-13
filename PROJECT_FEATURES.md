@@ -30,3 +30,19 @@
 
 \- Reject invalid login attempts.
 
+
+
+
+
+\## T-02: Manage User Accounts
+
+
+
+\- View user accounts.
+
+\- Edit user account information.
+
+\- Activate user accounts.
+
+\- Deactivate user accounts.
+
