@@ -1,0 +1,20 @@
+
+
+\# Changelog
+
+
+
+\## Version 1.0.0
+
+
+
+\- Initial project setup.
+
+\- Created README.md.
+
+\- Created PROJECT\_FEATURES.md.
+
+\- Added initial project documentation.
+
+
+
