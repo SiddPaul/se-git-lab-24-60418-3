@@ -1,5 +1,3 @@
-
-
 \# Changelog
 
 
@@ -17,4 +15,6 @@
 \- Added initial project documentation.
 
 
+
+\- Added T-01 admin login feature documentation.
 

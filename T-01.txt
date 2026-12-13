@@ -1,0 +1,14 @@
+
+Card Serial: T-01
+
+Title: Log in to the admin account
+
+As a: System Administrator
+
+I want to: Log in to the admin account
+
+So that: I can securely access the administration panel.
+
+Acceptance Criteria:
+1. Valid admin credentials must allow login.
+2. Invalid credentials must be rejected.
