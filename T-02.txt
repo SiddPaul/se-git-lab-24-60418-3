@@ -1,0 +1,16 @@
+
+Card Serial: T-02
+
+Title: Manage User Accounts
+
+As a: System Administrator
+
+I want to: Manage user accounts
+
+So that: I can control who can access the system.
+
+Acceptance Criteria:
+1. I can view user accounts.
+2. I can edit user account information.
+3. I can activate user accounts.
+4. I can deactivate user accounts.
