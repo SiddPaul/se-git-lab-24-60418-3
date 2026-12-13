@@ -1,5 +1,3 @@
-
-
 \# Project Features
 
 
@@ -21,4 +19,14 @@
 6\. Admin Dashboard
 
 
+
+\## T-01: Admin Login
+
+
+
+\- Secure administrator login.
+
+\- Validate admin credentials.
+
+\- Reject invalid login attempts.
 
